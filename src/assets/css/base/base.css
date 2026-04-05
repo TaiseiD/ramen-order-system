@@ -1,0 +1,44 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary: #7b1111;
+  --primary-dark: #5a0c0c;
+  --secondary: #e8e4dc;
+  --accent: #9caf88;
+  --text: #333;
+  --text-light: #666;
+  --white: #fff;
+  --cream: #f5f2ed;
+
+  --font-main: "Inter", sans-serif;
+  --font-display: "Playfair Display", serif;
+}
+
+body {
+  font-family: var(--font-main);
+  background: var(--secondary);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+  letter-spacing: 3px;
+  font-weight: 700;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
